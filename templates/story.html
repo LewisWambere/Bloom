@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#110d23">
+    <title>A Story Between Worlds | Bloom for Muna</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="storybook-page">
+
+    <main
+        class="storybook-shell"
+        id="storybook"
+        data-invitation-art="{{ url_for('static', filename='images/story-invitation.svg') }}"
+        data-bird-art="{{ url_for('static', filename='images/story-bird.svg') }}"
+        data-fish-art="{{ url_for('static', filename='images/story-fish.svg') }}"
+        data-meeting-art="{{ url_for('static', filename='images/story-meeting.svg') }}"
+    >
+        <header class="storybook-header">
+            <a class="storybook-wordmark" href="/">Bloom <span>for Muna</span></a>
+            <a class="storybook-garden-link" href="{{ url_for('garden') }}">
+                Visit Muna's flower garden <span aria-hidden="true">↗</span>
+            </a>
+        </header>
+
+        <article
+            class="storybook-panel"
+            id="chapterPanel"
+            tabindex="0"
+            aria-labelledby="chapterTitle"
+            aria-describedby="keyboardHint"
+        >
+            <div class="storybook-copy">
+                <p class="storybook-chapter" id="chapterStatus" role="status" aria-live="polite">
+                    Chapter 1 of 5: An invitation between worlds
+                </p>
+                <h1 class="storybook-title" id="chapterTitle">An invitation between worlds</h1>
+                <p class="storybook-text" id="chapterText">
+                    Muna, this little book is an invitation to a place where a violet sky watches over a blue sea.
+                    Turn the page and meet the two hearts who call them home.
+                </p>
+            </div>
+
+            <figure class="storybook-illustration">
+                <img
+                    class="storybook-art"
+                    id="chapterArt"
+                    src="{{ url_for('static', filename='images/story-invitation.svg') }}"
+                    alt="An open storybook beneath a lavender twilight sky."
+                    width="640"
+                    height="520"
+                >
+                <figcaption class="storybook-caption" id="chapterCaption">
+                    Every fairytale begins with a little wonder.
+                </figcaption>
+            </figure>
+        </article>
+
+        <nav class="chapter-progress" aria-label="Story chapter progress">
+            <ol>
+                <li><button class="chapter-marker is-current" type="button" aria-label="Go to chapter 1: An invitation between worlds" aria-current="step">1</button></li>
+                <li><button class="chapter-marker" type="button" aria-label="Go to chapter 2: The bird beneath the violet sky">2</button></li>
+                <li><button class="chapter-marker" type="button" aria-label="Go to chapter 3: The fish in Muna's blue sea">3</button></li>
+                <li><button class="chapter-marker" type="button" aria-label="Go to chapter 4: Where sky and sea said hello">4</button></li>
+                <li><button class="chapter-marker" type="button" aria-label="Go to chapter 5: The space between">5</button></li>
+            </ol>
+        </nav>
+
+        <div class="storybook-controls">
+            <button class="story-nav-button story-nav-button--quiet" id="previousChapter" type="button" disabled>
+                <span aria-hidden="true">←</span> Previous
+            </button>
+            <p class="storybook-keyboard-hint" id="keyboardHint">
+                Use the left and right arrow keys to turn pages.
+            </p>
+            <button class="story-nav-button" id="nextChapter" type="button" aria-keyshortcuts="ArrowRight">
+                Next chapter <span aria-hidden="true">→</span>
+            </button>
+            <a class="story-finish-link" id="finishStory" href="{{ url_for('letter') }}" hidden>
+                Open Muna's letter <span aria-hidden="true">♡</span>
+            </a>
+        </div>
+
+        <footer class="storybook-footer">
+            <span>A little world for Muna</span>
+            <span aria-hidden="true">✦</span>
+            <span>Made with love, just for Muna</span>
+        </footer>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/story.js') }}"></script>
+
+</body>
+</html>

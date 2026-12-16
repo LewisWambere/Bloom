@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Love Letter for Muna ♡</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="letter-page-body">
+
+    <main class="letter-page">
+
+        <div class="letter-card">
+
+            <p class="eyebrow">CHAPTER SIX · A LITTLE NOTE FOR MUNA</p>
+
+            <h1>Dear Muna,</h1>
+
+            <div class="letter-content">
+                <p>
+                    Muna, if I could give you one thing in this world,
+                    it would be the ability to see yourself
+                    through my eyes.
+                </p>
+
+                <p>
+                    Perhaps then you'd understand just how
+                    wonderfully special you are to me.
+                </p>
+
+                <p>
+                    Until then, let these little flowers
+                    remind you that I am always thinking of you.
+                </p>
+            </div>
+
+            <p class="signature">With all my love, always ♡</p>
+
+            <nav class="letter-navigation" aria-label="Continue your Bloom story">
+                <a href="{{ url_for('story') }}" class="letter-back">
+                    Read the story again
+                </a>
+                <a href="{{ url_for('garden') }}" class="letter-back">
+                    Back to Muna's Garden
+                </a>
+            </nav>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

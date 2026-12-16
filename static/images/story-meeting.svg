@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title description">
+  <title id="title">A bird and fish meet at the lavender horizon</title>
+  <desc id="description">A bird glides above a calm blue sea as a golden-finned fish swims below, their worlds meeting in a soft lavender glow.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#352957"/>
+      <stop offset="1" stop-color="#b58dbb"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#627eac"/>
+      <stop offset="1" stop-color="#1b355e"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#c594c5" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#f4cfdf" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#c594c5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fish" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffe8b1"/>
+      <stop offset="1" stop-color="#d3929d"/>
+    </linearGradient>
+    <radialGradient id="meeting-glow">
+      <stop stop-color="#f6d8ed" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#c2a4dc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="292" rx="34" fill="url(#sky)"/>
+  <path d="M0 267c82-14 146 3 220 0s145-13 217-2 131 9 203-3v40H0Z" fill="#9379a9" opacity=".55"/>
+  <path d="M0 293h640v227H0Z" fill="url(#sea)"/>
+  <ellipse cx="320" cy="293" rx="330" ry="62" fill="url(#meeting-glow)"/>
+  <path d="M0 294c97-9 168 5 253-1s151-8 225 1 116 6 162-1" fill="none" stroke="url(#horizon)" stroke-width="12"/>
+  <circle cx="462" cy="112" r="29" fill="#ffe2ad"/>
+  <circle cx="467" cy="109" r="29" fill="#79628e"/>
+  <path d="M210 163c25-26 53-39 86-42-15 24-36 43-63 56 39-9 73-3 103 16-37 16-76 18-116 5-22 17-45 24-70 20 18-10 30-22 37-36-20-2-36-10-49-25 26-4 51-2 72 6Z" fill="#f0d7ec"/>
+  <path d="M0 343c86-14 142 12 226 0m228 14c71-17 126-9 186 4M20 421c76-12 136 9 201 1m246 15c68-16 116-12 159-2" fill="none" stroke="#b9c9e6" stroke-linecap="round" stroke-opacity=".62" stroke-width="3"/>
+  <path d="M303 398c36-49 104-63 168-27-63 59-133 63-168 27Z" fill="url(#fish)" stroke="#ffe5b4" stroke-width="3"/>
+  <path d="m306 398-57-45 9 46-9 47Z" fill="#d5a179" stroke="#ffe5b4" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M384 381c7-18 18-29 34-33-4 17-1 30 8 41-17-6-30-8-42-8Zm-1 40c9 15 23 23 41 24-8-15-10-28-5-41-14 9-25 14-36 17Z" fill="#cc8c97" stroke="#ffe5b4" stroke-width="2.5"/>
+  <circle cx="432" cy="389" r="5.5" fill="#28364d"/>
+  <path d="M176 246c43 2 82 8 120 19m56-20c36-14 72-18 111-13" fill="none" stroke="#e9c3e3" stroke-linecap="round" stroke-opacity=".7" stroke-width="3"/>
+  <path d="M126 115h5m46-49h4m312 194h5m-54-95h4m-366 9h4" stroke="#fff0d4" stroke-linecap="round" stroke-width="4"/>
+</svg>

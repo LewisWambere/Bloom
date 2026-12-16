@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Muna's Garden 🌷</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="garden-page">
+
+    <div class="garden-overlay">
+        <div class="garden-heading">
+            <p class="eyebrow">A LITTLE WORLD FOR MUNA</p>
+
+            <h1>Muna's Garden, where beautiful things <span>bloom.</span></h1>
+
+            <p>Every flower, firefly, and wish was planted with you in mind, Muna.</p>
+        </div>
+
+        <div class="garden-controls">
+            <button id="bloomButton">Make a wish, Muna ✨</button>
+            <a href="/letter" class="letter-link">A little letter for Muna ♡</a>
+        </div>
+    </div>
+
+    <canvas id="gardenCanvas"></canvas>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <script src="{{ url_for('static', filename='js/garden.js') }}"></script>
+
+</body>
+</html>
