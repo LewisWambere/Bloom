@@ -725,3 +725,747 @@ body.letter-page-body .letter-card {
         opacity: 1;
     }
 }
+/* =========================================
+   BLOOM — MUNA'S TWO-SIDED LOVE LETTER
+========================================= */
+
+.letter-page.letter-experience {
+
+    position: relative;
+
+    isolation: isolate;
+
+    min-height: 100svh;
+
+    padding: 42px 20px;
+
+    display: grid;
+
+    place-items: center;
+
+    background:
+        radial-gradient(
+            ellipse at 18% 12%,
+            #47366f88,
+            transparent 42%
+        ),
+        radial-gradient(
+            ellipse at 88% 88%,
+            #28517b55,
+            transparent 40%
+        ),
+        #100b18;
+
+}
+
+
+.letter-page.letter-experience::before,
+.letter-page.letter-experience::after {
+
+    position: fixed;
+
+    content: "";
+
+    width: 240px;
+
+    height: 240px;
+
+    border-radius: 50%;
+
+    filter: blur(100px);
+
+    opacity: .2;
+
+    pointer-events: none;
+
+    z-index: -1;
+
+}
+
+
+.letter-page.letter-experience::before {
+
+    background: #bd78bd;
+
+    top: 5%;
+
+    left: -100px;
+
+}
+
+
+.letter-page.letter-experience::after {
+
+    background: #649acb;
+
+    bottom: 0;
+
+    right: -100px;
+
+}
+
+
+/* LETTER SCENE */
+
+.letter-scene {
+
+    width: min(100%, 620px);
+
+    perspective: 1800px;
+
+}
+
+
+/* MAIN FLIPPING CARD */
+
+.letter-card.letter-flipper {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: none;
+
+    min-height: 650px;
+
+    padding: 0;
+
+    border: 0;
+
+    border-radius: 8px;
+
+    background: transparent;
+
+    backdrop-filter: none;
+
+    box-shadow: none;
+
+    text-align: center;
+
+    transform-style: preserve-3d;
+
+    transition:
+        transform 1.05s cubic-bezier(.2,.72,.18,1);
+
+    animation: none;
+
+}
+
+
+.letter-card.letter-flipper.is-flipped {
+
+    transform: rotateY(180deg);
+
+}
+
+
+/* BOTH SIDES */
+
+.letter-face {
+
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    border-radius: 8px;
+
+    -webkit-backface-visibility: hidden;
+
+    backface-visibility: hidden;
+
+    box-shadow:
+        0 28px 85px #0008,
+        0 4px 18px #0005;
+
+}
+
+
+/* =========================================
+   FRONT OF THE LETTER
+========================================= */
+
+.letter-front {
+
+    position: relative;
+
+    min-height: 650px;
+
+    padding: 66px 58px 42px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #38283a;
+
+    background:
+        radial-gradient(
+            circle at 90% 8%,
+            #f7e6ed 0,
+            transparent 25%
+        ),
+        linear-gradient(
+            145deg,
+            #fff9f0,
+            #f6e9e7 58%,
+            #f1e4ef
+        );
+
+    border: 1px solid #f6d8df;
+
+}
+
+
+.letter-paper-detail {
+
+    position: absolute;
+
+    inset: 13px;
+
+    border: 1px solid #c9a9a866;
+
+    pointer-events: none;
+
+}
+
+
+.letter-front .eyebrow {
+
+    position: relative;
+
+    margin: 0 0 24px;
+
+    color: #a46d87;
+
+    font-size: 9px;
+
+    letter-spacing: 3.2px;
+
+    line-height: 1.8;
+
+}
+
+
+.letter-front h1 {
+
+    position: relative;
+
+    margin: 0 0 26px;
+
+    color: #76506d;
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(39px, 7vw, 54px);
+
+    font-weight: 400;
+
+}
+
+
+.letter-front .letter-content {
+
+    position: relative;
+
+    max-width: 450px;
+
+    color: #554652;
+
+    font-family: 'DM Sans', sans-serif;
+
+    font-size: 15px;
+
+    line-height: 2;
+
+}
+
+
+.letter-front .letter-content p {
+
+    margin: 0 0 18px;
+
+}
+
+
+.letter-front .signature {
+
+    position: relative;
+
+    margin: 15px 0 24px;
+
+    color: #a45f83;
+
+    font-size: 19px;
+
+}
+
+
+/* FLIP BUTTON */
+
+.letter-flip-button {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    min-height: 42px;
+
+    margin: 0;
+
+    padding: 10px 18px;
+
+    border: 1px solid #b987a0a8;
+
+    border-radius: 30px;
+
+    background: #fff9f0a8;
+
+    color: #81566f;
+
+    font: 500 12px 'DM Sans', sans-serif;
+
+    letter-spacing: .03em;
+
+    cursor: pointer;
+
+    transition:
+        background .25s ease,
+        transform .25s ease,
+        border-color .25s ease;
+
+}
+
+
+.letter-flip-button:hover {
+
+    background: #fff;
+
+    border-color: #a96d8b;
+
+    transform: translateY(-2px);
+
+}
+
+
+.letter-flip-button:focus-visible {
+
+    outline: 3px solid #8ebde8;
+
+    outline-offset: 4px;
+
+}
+
+
+/* NAVIGATION */
+
+.letter-navigation {
+
+    position: relative;
+
+    margin-top: 28px;
+
+    gap: 12px 24px;
+
+}
+
+
+.letter-front .letter-back {
+
+    color: #98728b;
+
+    font-size: 11px;
+
+}
+
+
+.letter-front .letter-back:hover {
+
+    color: #694464;
+
+}
+
+
+/* =========================================
+   BACK OF THE LETTER
+========================================= */
+
+.letter-reverse {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 34px 30px 28px;
+
+    transform: rotateY(180deg);
+
+    color: #f9eaf2;
+
+    border: 1px solid #d6b2d4;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 38%,
+            #59406c 0%,
+            #30213f 48%,
+            #171126 100%
+        );
+
+}
+
+
+.reverse-frame {
+
+    position: absolute;
+
+    inset: 13px;
+
+    border: 1px solid #d9b8d377;
+
+    pointer-events: none;
+
+}
+
+
+.bouquet-kicker {
+
+    position: relative;
+
+    z-index: 1;
+
+    margin: 5px 0 0;
+
+    color: #e8c9df;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+}
+
+
+/* BOUQUET CANVAS */
+
+.bouquet-stage {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 405px;
+
+    margin: 3px 0 -3px;
+
+}
+
+
+.letter-bouquet-canvas {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    z-index: 1;
+
+}
+
+
+/* FALLBACK FLOWERS */
+
+.bouquet-fallback {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: grid;
+
+    place-content: center;
+
+    color: #f2aeca;
+
+    font-size: 76px;
+
+    text-shadow: 0 0 25px #f2aeca77;
+
+}
+
+
+.bouquet-fallback span {
+
+    display: inline-block;
+
+    color: #c7a2ee;
+
+    transform: translate(42px,-24px) scale(.8);
+
+}
+
+
+.bouquet-webgl-ready .bouquet-fallback {
+
+    display: none;
+
+}
+
+
+/* BOUQUET INSCRIPTION */
+
+.bouquet-inscription {
+
+    position: relative;
+
+    z-index: 2;
+
+    margin-top: -4px;
+
+    text-align: center;
+
+}
+
+
+.bouquet-inscription p {
+
+    margin: 0 0 5px;
+
+    color: #fff0e8;
+
+    font: italic 30px 'Playfair Display', serif;
+
+}
+
+
+.bouquet-inscription span {
+
+    color: #e5bdd8;
+
+    font: italic 14px 'Playfair Display', serif;
+
+}
+
+
+/* RETURN BUTTON */
+
+.letter-return-button {
+
+    margin-top: 20px;
+
+    border-color: #d8b5d588;
+
+    background: #ffffff0d;
+
+    color: #f0d9e9;
+
+}
+
+
+.letter-return-button:hover {
+
+    background: #ffffff1b;
+
+    border-color: #edc8df;
+
+}
+
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 650px) {
+
+    .letter-page.letter-experience {
+
+        padding: 22px 14px;
+
+    }
+
+    .letter-card.letter-flipper {
+
+        min-height: 620px;
+
+    }
+
+    .letter-front {
+
+        min-height: 620px;
+
+        padding: 48px 30px 32px;
+
+    }
+
+    .letter-front .letter-content {
+
+        font-size: 14px;
+
+        line-height: 1.85;
+
+    }
+
+    .bouquet-stage {
+
+        height: 380px;
+
+    }
+
+    .letter-reverse {
+
+        padding: 28px 20px 24px;
+
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 420px) {
+
+    .letter-page.letter-experience {
+
+        padding: 16px 10px;
+
+    }
+
+    .letter-card.letter-flipper {
+
+        min-height: 610px;
+
+    }
+
+    .letter-front {
+
+        min-height: 610px;
+
+        padding: 42px 23px 28px;
+
+    }
+
+    .letter-front .eyebrow {
+
+        font-size: 8px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .letter-front .letter-content {
+
+        font-size: 13px;
+
+        line-height: 1.8;
+
+    }
+
+    .letter-front .signature {
+
+        font-size: 17px;
+
+    }
+
+    .letter-navigation {
+
+        gap: 10px 16px;
+
+    }
+
+    .bouquet-stage {
+
+        height: 350px;
+
+    }
+
+    .bouquet-inscription p {
+
+        font-size: 27px;
+
+    }
+
+    .letter-reverse {
+
+        padding: 25px 16px 22px;
+
+    }
+
+}
+
+
+/* SHORT DESKTOP SCREENS */
+
+@media (max-height: 720px) and (min-width: 651px) {
+
+    .letter-page.letter-experience {
+
+        padding-top: 24px;
+
+        padding-bottom: 24px;
+
+    }
+
+    .letter-card.letter-flipper,
+    .letter-front {
+
+        min-height: 610px;
+
+    }
+
+    .letter-front {
+
+        padding-top: 45px;
+
+        padding-bottom: 28px;
+
+    }
+
+    .bouquet-stage {
+
+        height: 365px;
+
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .letter-card.letter-flipper {
+
+        transition: none;
+
+    }
+
+    .letter-flip-button {
+
+        transition: none;
+
+    }
+
+}

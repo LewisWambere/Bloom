@@ -1,58 +1,150 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100b18">
 
     <title>A Love Letter for Muna ♡</title>
 
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 
 <body class="letter-page-body">
 
-    <main class="letter-page">
+    <main class="letter-page letter-experience">
 
-        <div class="letter-card">
+        <div class="letter-scene">
 
-            <p class="eyebrow">CHAPTER SIX · A LITTLE NOTE FOR MUNA</p>
+            <div class="letter-card letter-flipper" id="letterCard">
 
-            <h1>Dear Muna,</h1>
+                <!-- FRONT OF THE LETTER -->
+                <section class="letter-face letter-front"
+                         aria-label="The front of Muna's letter">
 
-            <div class="letter-content">
-                <p>
-                    Muna, if I could give you one thing in this world,
-                    it would be the ability to see yourself
-                    through my eyes.
-                </p>
+                    <div class="letter-paper-detail" aria-hidden="true"></div>
 
-                <p>
-                    Perhaps then you'd understand just how
-                    wonderfully special you are to me.
-                </p>
+                    <p class="eyebrow">
+                        CHAPTER SIX · A LITTLE NOTE FOR MUNA
+                    </p>
 
-                <p>
-                    Until then, let these little flowers
-                    remind you that I am always thinking of you.
-                </p>
+                    <h1>Dear Muna,</h1>
+
+                    <div class="letter-content">
+
+                        <p>
+                            Muna, if I could give you one thing in this world,
+                            it would be the ability to see yourself through my eyes.
+                        </p>
+
+                        <p>
+                            Perhaps then you'd understand just how wonderfully
+                            special you are to me.
+                        </p>
+
+                        <p>
+                            Until then, let these little flowers remind you
+                            that I am always thinking of you.
+                        </p>
+
+                    </div>
+
+                    <p class="signature">
+                        With all my love, always ♡
+                    </p>
+
+                    <button
+                        class="letter-flip-button"
+                        type="button"
+                        data-flip
+                        aria-pressed="false"
+                        aria-label="Turn the letter over to reveal Muna's bouquet">
+
+                        Turn this little letter over
+                        <span aria-hidden="true">↗</span>
+
+                    </button>
+
+                    <nav class="letter-navigation"
+                         aria-label="Continue your Bloom story">
+
+                        <a href="{{ url_for('story') }}"
+                           class="letter-back">
+                            Read the story again
+                        </a>
+
+                        <a href="{{ url_for('garden') }}"
+                           class="letter-back">
+                            Back to Muna's Garden
+                        </a>
+
+                    </nav>
+
+                </section>
+
+
+                <!-- BACK OF THE LETTER -->
+                <section class="letter-face letter-reverse"
+                         aria-label="A bouquet made for Muna"
+                         aria-hidden="true">
+
+                    <div class="reverse-frame" aria-hidden="true"></div>
+
+                    <p class="bouquet-kicker">
+                        A LITTLE SOMETHING FOR YOU
+                    </p>
+
+                    <div class="bouquet-stage">
+
+                        <canvas
+                            id="letterFlowers"
+                            class="letter-bouquet-canvas"
+                            aria-label="An animated 3D bouquet of flowers">
+                        </canvas>
+
+                        <div class="bouquet-fallback" aria-hidden="true">
+                            ✿<span>✿</span>❀
+                        </div>
+
+                    </div>
+
+                    <div class="bouquet-inscription">
+
+                        <p>For Muna,</p>
+
+                        <span>with all my love ♡</span>
+
+                    </div>
+
+                    <button
+                        class="letter-flip-button letter-return-button"
+                        type="button"
+                        data-flip
+                        aria-pressed="true"
+                        aria-label="Turn the letter back to read the message">
+
+                        Turn back to the letter
+                        <span aria-hidden="true">↶</span>
+
+                    </button>
+
+                </section>
+
             </div>
-
-            <p class="signature">With all my love, always ♡</p>
-
-            <nav class="letter-navigation" aria-label="Continue your Bloom story">
-                <a href="{{ url_for('story') }}" class="letter-back">
-                    Read the story again
-                </a>
-                <a href="{{ url_for('garden') }}" class="letter-back">
-                    Back to Muna's Garden
-                </a>
-            </nav>
 
         </div>
 
     </main>
+
+
+    <!-- THREE.JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- BOUQUET ANIMATION -->
+    <script src="{{ url_for('static', filename='js/letter-bouquet.js') }}"></script>
+
+    <!-- LETTER FLIP INTERACTION -->
+    <script src="{{ url_for('static', filename='js/letter-flip.js') }}"></script>
 
 </body>
 </html>
