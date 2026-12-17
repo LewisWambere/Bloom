@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
 
 * {
@@ -679,5 +678,50 @@ body.letter-page-body {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
+    }
+}
+
+/* =================================
+   LETTER PAGE FLOWERS
+   (drawn by static/js/letter-flowers.js)
+================================= */
+
+/* The canvas sits above the page background (.letter-page paints its own
+   gradient) but below the card, so the flowers are "behind the letter" and
+   the card's backdrop blur softens anything that passes beneath it. */
+.letter-flowers {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    pointer-events: none;
+    animation: letterFlowersFade 2.2s ease 0.2s forwards;
+}
+
+body.letter-page-body .letter-card {
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes letterFlowersFade {
+    to {
+        opacity: 1;
+    }
+}
+
+/* On phones the card fills the screen, so a soft scrim keeps the text readable */
+@media (max-width: 700px) {
+    .letter-card {
+        background: #100b1866;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .letter-flowers {
+        animation: none;
+        opacity: 1;
     }
 }
